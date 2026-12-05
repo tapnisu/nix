@@ -1,10 +1,15 @@
-{lib, ...}: {
+{
+  lib,
+  pkgs,
+  ...
+}: {
   programs.zed-editor = {
     enable = true;
     extensions = ["nix" "toml" "rust"];
     userSettings = {
       autosave = "on_focus_change";
       auto_update = false;
+      base_keymap = "VSCode";
       disable_ai = true;
       terminal = {
         font_family = "IosevkaTerm Nerd Font";
@@ -33,7 +38,26 @@
           };
         };
       };
+      lsp.basedpyright.binary = {
+        path = "${pkgs.basedpyright}/bin/basedpyright-langserver";
+        arguments = ["--stdio"];
+      };
     };
+    userKeymaps = [
+      {
+        context = "Workspace";
+        bindings = {
+          "ctrl-ё" = "terminal_panel::Toggle";
+          "ctrl-shift-ё" = "workspace::NewTerminal";
+        };
+      }
+      {
+        context = "Terminal";
+        bindings = {
+          "ctrl-ё" = "terminal_panel::Toggle";
+        };
+      }
+    ];
   };
 
   home.sessionVariables.EDITOR = lib.mkDefault "zed";
