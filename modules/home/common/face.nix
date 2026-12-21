@@ -1,7 +1,7 @@
 {pkgs, ...}: let
   githubAvatar = pkgs.fetchurl {
     url = "https://gravatar.com/userimage/251261816/ba46dc9d62611888e26ba7ccc3bcbb76.jpeg?v=1769899883000&size=1024";
-    hash = "sha256-UNabYZ5fKJs8uZhxIJL7xKNokaf5jsCV+qoZ9LdkewM=";
+    hash = "sha256-8H8QoCTPhuvs8VzHuxESVdDx/KletJF0YyuBETXVAX8=";
   };
 in {
   home.file.".face".source = githubAvatar;
