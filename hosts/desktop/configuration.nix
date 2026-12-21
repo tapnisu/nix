@@ -13,6 +13,7 @@
     ../../modules/hosts/suwayomi.nix
 
     ../../modules/hosts/syncthing
+    ../../modules/hosts/syncthing/desktop.nix
   ];
 
   networking.hostName = "tapnisu-desktop";
