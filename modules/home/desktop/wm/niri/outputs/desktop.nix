@@ -1,10 +1,10 @@
 {...}: {
   programs.niri.settings.outputs = {
-    "DP-1" = {
+    "DP-3" = {
       mode = {
         width = 1920;
         height = 1080;
-        refresh = 239.960;
+        refresh = 239.964;
       };
       scale = 1.0;
       position = {
@@ -13,11 +13,11 @@
       };
     };
 
-    "DP-2" = {
+    "DP-1" = {
       mode = {
         width = 1920;
         height = 1080;
-        refresh = 74.970;
+        refresh = 74.973;
       };
       scale = 1.0;
       position = {
@@ -30,7 +30,7 @@
       mode = {
         width = 1920;
         height = 1080;
-        refresh = 74.970;
+        refresh = 74.973;
       };
       scale = 1.0;
       transform.rotation = 270;
