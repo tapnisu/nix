@@ -23,6 +23,7 @@
     qbittorrent
     gnome-calculator
     gnome-calendar
+    opencode
 
     nmgui
     overskride

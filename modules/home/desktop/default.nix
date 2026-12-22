@@ -7,6 +7,7 @@
     ./gui.nix
     ./keepassxc.nix
     ./mpv.nix
+    ./ollama.nix
     ./packages.nix
     ./polkit.nix
     ./throne.nix

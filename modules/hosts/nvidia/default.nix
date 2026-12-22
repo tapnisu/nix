@@ -3,6 +3,7 @@
     # works without Unfree = true?
     # ./ffmpeg.nix
     ./obs.nix
+    ./ollama.nix
   ];
 
   hardware.nvidia = {
