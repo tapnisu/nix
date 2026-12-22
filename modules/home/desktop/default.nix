@@ -1,7 +1,6 @@
 {...}: {
   imports = [
     ./alacritty.nix
-    ./dae.nix
     ./firefox.nix
     ./gaming.nix
     ./gui.nix

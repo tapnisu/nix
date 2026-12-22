@@ -8,6 +8,7 @@
   imports = [
     inputs.minegrub-world-sel-theme.nixosModules.default
     "${inputs.nix-flatpak}/modules/nixos.nix"
+    ../dae.nix
   ];
 
   boot = {
@@ -86,6 +87,7 @@
   };
 
   programs.niri.enable = true;
+  services.desktopManager.gnome.enable = true;
   services.displayManager.gdm.enable = true;
   services.displayManager.defaultSession = "niri";
 
