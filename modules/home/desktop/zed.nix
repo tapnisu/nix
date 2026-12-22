@@ -47,14 +47,14 @@
       {
         context = "Workspace";
         bindings = {
-          "ctrl-ё" = "terminal_panel::Toggle";
-          "ctrl-shift-ё" = "workspace::NewTerminal";
+          "ctrl-@" = "terminal_panel::Toggle";
+          "ctrl-shift-@" = "workspace::NewTerminal";
         };
       }
       {
         context = "Terminal";
         bindings = {
-          "ctrl-ё" = "terminal_panel::Toggle";
+          "ctrl-@" = "terminal_panel::Toggle";
         };
       }
     ];
