@@ -1,7 +1,4 @@
-{
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
   home.packages = with pkgs; [
     spotifast
 
@@ -18,7 +15,7 @@
     imv
     swaybg
     telegram-desktop
-    vencord
+    vesktop
     moonlight-qt
     obsidian
     readest
