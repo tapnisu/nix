@@ -1,7 +1,6 @@
 # https://yomaq.github.io/posts/nvidia-on-nixos-wsl-ollama-up-24-7-on-your-gaming-pc/
 {pkgs, ...}: {
   services.xserver.videoDrivers = ["nvidia"];
-  hardware.nvidia.open = true;
 
   environment.sessionVariables = {
     CUDA_PATH = "${pkgs.cudatoolkit}";

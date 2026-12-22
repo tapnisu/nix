@@ -12,6 +12,8 @@
     ../../modules/hosts/openssh.nix
     ../../modules/hosts/suwayomi.nix
 
+    ../../modules/hosts/nvidia
+
     ../../modules/hosts/syncthing
     ../../modules/hosts/syncthing/desktop.nix
   ];

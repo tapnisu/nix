@@ -5,5 +5,12 @@
     ./obs.nix
   ];
 
+  hardware.nvidia = {
+    open = true;
+    modesetting.enable = true;
+  };
+
+  services.xserver.videoDrivers = [ "nvidia" ];
+
   nixpkgs.config.cudaSupport = true;
 }
